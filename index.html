@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Stopwatch - Precision Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-pattern"></div>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <h1>You're on Prashant's Watch</h1>
+            </div>
+            <p class="subtitle">Professional Precision Timer</p>
+        </header>
+        
+        <main class="main-content">
+            <div class="watch-container">
+                <div class="watch-3d">
+                    <div class="watch-face">
+                        <div class="watch-markers">
+                            <div class="marker marker-12"></div>
+                            <div class="marker marker-3"></div>
+                            <div class="marker marker-6"></div>
+                            <div class="marker marker-9"></div>
+                        </div>
+                        <div class="watch-hands">
+                            <div class="hand second-hand" id="secondHand"></div>
+                            <div class="hand minute-hand" id="minuteHand"></div>
+                            <div class="center-dot"></div>
+                        </div>
+                    </div>
+                    <div class="watch-bezel"></div>
+                </div>
+            </div>
+            
+            <div class="stopwatch-panel">
+                <div class="time-display-container">
+                    <div class="time-display" id="timeDisplay">00:00:00</div>
+                    <div class="milliseconds" id="milliseconds">000</div>
+                </div>
+                
+                <div class="controls">
+                    <button class="btn btn-start" id="startBtn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M8 5v14l11-7z" fill="currentColor"/>
+                        </svg>
+                        <span>Start</span>
+                    </button>
+                    <button class="btn btn-pause" id="pauseBtn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" fill="currentColor"/>
+                        </svg>
+                        <span>Pause</span>
+                    </button>
+                    <button class="btn btn-reset" id="resetBtn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M4 12a8 8 0 0 1 8-8V2.5L16 6l-4 3.5V8a6 6 0 1 0 6 6h1.5a7.5 7.5 0 1 1-7.5-7.5z" fill="currentColor"/>
+                        </svg>
+                        <span>Reset</span>
+                    </button>
+                    <button class="btn btn-lap" id="lapBtn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/>
+                        </svg>
+                        <span>Lap</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+        
+        <div class="lap-times-section">
+            <h3>Lap Times</h3>
+            <div class="lap-times-container">
+                <ul class="lap-times" id="lapTimes"></ul>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
